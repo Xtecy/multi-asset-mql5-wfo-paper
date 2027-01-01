@@ -1,0 +1,21 @@
+# Proprietary MQL5 source, binaries, and presets
+*.mq5
+*.ex5
+*.mqh
+*.set
+
+# Trade exports, historical tick/bar caches, and logs
+*.csv
+*.tkc
+*.hst
+*.log
+
+# Secrets and credentials
+.env
+*.key
+*.pem
+
+# Python and OS artifacts
+__pycache__/
+.DS_Store
+Thumbs.db

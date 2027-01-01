@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Cross-Asset Systematic Blending under Realistic Execution Constraints: Walk-Forward Validation of US100 ORB, XAUUSD Session Breakout, and Crypto Volatility-Scaled Trend Following"
+message: "If you use this working paper or its locked metrics artifact, please cite it using the metadata below."
+type: report
+authors:
+  - family-names: "Poernomo"
+    given-names: "Mirza Adjie"
+    affiliation: "Independent Researcher"
+    email: "xtecydotcom@gmail.com"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+repository-code: "https://github.com/Xtecy/multi-asset-mql5-wfo-paper"
+keywords:
+  - algorithmic trading
+  - walk-forward optimization
+  - opening range breakout
+  - volatility targeting
+  - multi-strategy portfolio
+  - Monte Carlo risk analysis
+  - cross-asset diversification
+  - MetaTrader 5
